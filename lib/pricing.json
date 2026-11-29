@@ -1,0 +1,13 @@
+{
+  "_note": "料金の元データ（2026-11-29〜）。トップ・/plan・各プラン・特商法・Q&A・構造化データ・llms.txt はここから組み立てる。利用規約（契約の中身＝改定日を付けて意図して直す）と記事は手書き。ここと食い違うとビルドが止まる（scripts/price-check.mjs）。契約書PDFも一緒に直す",
+  "plans": {
+    "photo": { "standard": 100000, "hairmake": 155000 },
+    "photo-movie": { "standard": 150000, "hairmake": 205000 },
+    "movie": { "standard": 100000, "hairmake": 155000 }
+  },
+  "fees": {
+    "weekend": 10000,
+    "overnight": 18000
+  },
+  "travelOrigin": "大須観音駅"
+}

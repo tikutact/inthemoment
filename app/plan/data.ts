@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
+import { planPrice, fees } from "@/lib/pricing";
 
 export type Tier = {
   name: string;
@@ -26,11 +27,11 @@ export type PlanData = {
 };
 
 // 料金の注記。トップ・/plan・各プランのページ・llms.txt がここを読む。
-// 同じ金額が利用規約（app/terms）・特商法（app/tokushoho）・Q&A（app/qa/data.ts）・契約書にも書いてあるので、変えるときは一緒に直す
+// 金額は lib/pricing.json が元。利用規約・記事・契約書PDFは手書きなので、料金を変えたら一緒に直す（食い違うとビルドが止まる）
 export const planNotes = [
-  "土日祝日は +¥10,000",
-  "交通費別途（大須観音駅起算）",
-  "宿泊を伴う出張は +¥18,000（宿泊費は別途実費）",
+  `土日祝日は +${fees.weekend}`,
+  `交通費別途（${fees.travelOrigin}起算）`,
+  `宿泊を伴う出張は +${fees.overnight}（宿泊費は別途実費）`,
   "カット数は最低保証枚数",
   "表示価格はすべて税込",
 ];
@@ -60,7 +61,7 @@ export const plans: Record<string, PlanData> = {
     tiers: [
       {
         name: "Standard Plan",
-        price: "¥100,000",
+        price: planPrice("photo", "standard"),
         included: [
           "撮影時間 4時間",
           "お写真 100カット",
@@ -69,7 +70,7 @@ export const plans: Record<string, PlanData> = {
       },
       {
         name: "Hairmake Plan",
-        price: "¥155,000",
+        price: planPrice("photo", "hairmake"),
         included: [
           "撮影時間 4時間",
           "お写真 100カット",
@@ -105,7 +106,7 @@ export const plans: Record<string, PlanData> = {
     tiers: [
       {
         name: "Standard Plan",
-        price: "¥150,000",
+        price: planPrice("photo-movie", "standard"),
         included: [
           "撮影時間 4時間",
           "お写真 100カット",
@@ -115,7 +116,7 @@ export const plans: Record<string, PlanData> = {
       },
       {
         name: "Hairmake Plan",
-        price: "¥205,000",
+        price: planPrice("photo-movie", "hairmake"),
         included: [
           "撮影時間 4時間",
           "お写真 100カット",
@@ -152,7 +153,7 @@ export const plans: Record<string, PlanData> = {
     tiers: [
       {
         name: "Standard Plan",
-        price: "¥100,000",
+        price: planPrice("movie", "standard"),
         included: [
           "撮影時間 4時間",
           "オープニングムービー 約2分",
@@ -161,7 +162,7 @@ export const plans: Record<string, PlanData> = {
       },
       {
         name: "Hairmake Plan",
-        price: "¥155,000",
+        price: planPrice("movie", "hairmake"),
         included: [
           "撮影時間 4時間",
           "オープニングムービー 約2分",

@@ -8,7 +8,7 @@ import { SiLine, SiInstagram } from "react-icons/si";
 import { getArticles } from "@/lib/notion";
 import JsonLd from "@/components/JsonLd";
 import { localBusinessLd } from "@/lib/structured-data";
-import { planNotes } from "@/app/plan/data";
+import { planNotes, plans } from "@/app/plan/data";
 import { phraseHtml } from "@/lib/wrap";
 
 export const revalidate = 60;
@@ -17,16 +17,17 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
+// 料金・時間・カット数は app/plan/data.ts（金額の元は lib/pricing.json）から
 const photoPlan = [
-  { duration: "4 h", price: "¥100,000", cuts: "100 cuts" },
+  { duration: plans.photo.duration, price: plans.photo.tiers[0].price, cuts: plans.photo.cuts },
 ];
 
 const photoMoviePlan = [
-  { duration: "4 h", price: "¥150,000", cuts: "100 cuts" },
+  { duration: plans["photo-movie"].duration, price: plans["photo-movie"].tiers[0].price, cuts: plans["photo-movie"].cuts },
 ];
 
 const moviePlan = [
-  { duration: "4 h", price: "¥100,000", cuts: "約2分" },
+  { duration: plans.movie.duration, price: plans.movie.tiers[0].price, cuts: "約2分" },
 ];
 
 export default async function Home() {

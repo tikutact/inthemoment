@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node scripts/gallery-thumbs.mjs",
+    "prebuild": "node scripts/gallery-thumbs.mjs && node scripts/price-check.mjs",
+    "price:check": "node scripts/price-check.mjs",
     "build": "next build",
     "start": "next start",
     "gallery:thumbs": "node scripts/gallery-thumbs.mjs"

@@ -42,3 +42,14 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - `##` が2つ以上ある記事にだけ出す。見出しを足す・消す・並べ替えれば目次も自動で追随する
 - アンカーidは日本語見出しをそのまま使わず連番（日本語idはURLで%エンコードされ読めなくなるため）。固定ナビ対策に `.prose-journal h2 { scroll-margin-top }` を入れてある
 - 記事本文に目次のmarkdownを書き足さないこと（二重表示になる）
+
+# 料金の元データ（2026-11-29）
+
+**金額は `lib/pricing.json` が元。ページに金額を手打ちしない。**
+
+- トップ・/plan・各プラン・特商法・Q&A・構造化データ（priceRange）・llms.txt は `lib/pricing.ts`（`planPrice` / `fees` / `priceRange`）経由で読む
+- 利用規約（`app/terms`）と記事（`content/journal`）、契約書PDFは手書きのまま（規約は契約の中身なので改定日を付けて意図して直す／記事の金額はChatGPT対策で残す）
+- `npm run build` の前に `scripts/price-check.mjs` が走り、手書きの金額が料金表と食い違うとビルドが止まる（`npm run price:check` で単体実行）。よその金額（平均など）で止まったら、スクリプトの `isOutside` で外す
+- チェックの限界: プラン名と金額が別の行（mdの表の見出しと中身など）にあると、どのプランの金額かまでは確かめない。プラン名の無い「○,○○○円」（会場の利用料など）は見ない。プラン名の無い金額はどれか1つのプランの料金と合えば通す（PHOTOとMOVIEが同額のため）。土日祝の総額例（「20万5000円に1万円を足して21万5000円」）は、値上げ後の別の料金と偶然同じ額になると見逃す
+- `pricing.json` には公開中のプランだけを置く（構造化データの価格帯に入るため）
+- 料金を変える手順: pricing.json → price:check が挙げる規約・記事を直す → 規約の改定日 → 契約書PDF

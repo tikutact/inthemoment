@@ -11,7 +11,7 @@ import { planList, planNotes as notes } from "./data";
 export const metadata: Metadata = pageMetadata({
   title: "PLAN - 前撮り・フォトウェディングの料金プラン一覧",
   description:
-    "in the momentの前撮り・フォトウェディング料金プラン一覧。PHOTO（¥100,000〜）・PHOTO + MOVIE（¥150,000〜）・MOVIE（¥100,000〜）の3プラン。撮影4時間・カラーグレーディング込み、表示価格はすべて税込です。",
+    `in the momentの前撮り・フォトウェディング料金プラン一覧。${planList.map((p) => `${p.name}（${p.tiers[0].price}〜）`).join("・")}の3プラン。撮影4時間・カラーグレーディング込み、表示価格はすべて税込です。`,
   path: "/plan",
 });
 
