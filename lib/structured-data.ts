@@ -82,10 +82,9 @@ export function localBusinessLd(): Record<string, unknown> {
     email: "tikutact@gmail.com",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "大須2-11-18 UI大須ビル3F",
+      // 出張撮影でお客様が来る場所ではないので市区まで（特商法の表記で所在地を伏せているのに合わせる・2026-11-29）
       addressLocality: "名古屋市中区",
       addressRegion: "愛知県",
-      postalCode: "460-0011",
       addressCountry: "JP",
     },
     areaServed: [
