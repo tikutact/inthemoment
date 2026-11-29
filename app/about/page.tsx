@@ -29,7 +29,7 @@ export default function AboutPage() {
             {/* 1列 */}
             <div className="grid grid-cols-2 gap-1 md:gap-2">
               <img src="/gallery/case-01/DSCF2803.jpg" alt="" className="w-full aspect-[3/4] object-cover" />
-              <img src="/gallery/case-02/20251124-rie-tomo5965.jpg" alt="" className="w-full aspect-[3/4] object-cover" />
+              <img src="/gallery/case-02/case-02-5965.jpg" alt="" className="w-full aspect-[3/4] object-cover" />
               <img src="/gallery/case-03/DSCF4512.jpg" alt="" className="w-full aspect-[3/4] object-cover" />
               <img src="/gallery/case-04/DSCF3036.jpg" alt="" className="w-full aspect-[3/4] object-cover" />
             </div>

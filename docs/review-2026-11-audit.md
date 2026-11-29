@@ -116,7 +116,7 @@
 - **PC の PLAN ドロップダウンはマウスホバーでしか開かない**（`components/Navigation.tsx:79-80`）。キーボードの Tab では、見えない（opacity 0）リンクにフォーカスが入る
 - **Q&A アコーディオン**（`components/QaAccordion.tsx:20-24`）に `aria-expanded` / `aria-controls` がない。回答は DOM に常にあるので検索・AI からは読める
 - **コントラスト**: 補足文字色 `#9a9088` は背景 `#faf7f2` に対して **2.92:1**、`#f3f0eb` に対して 2.75:1（WCAG AA の 4.5:1 に届かない）。しかも 8〜10px の小さな文字（ラベル・日付・フッター・Q&A のカテゴリ名・規約の※注記）に使っている。本文色 `#6b6560` は 5.38:1 で合格。トーンに関わるので判断事項
-- **alt**: ギャラリーは「Y & H 1」「Y & H 2」…と連番だけ（`components/ShowcaseStrip.tsx:128`、`app/gallery/[id]/page.tsx:64`）。帯は2周分描画するので、alt も「1〜2N」まで続く。ジャーナル本文の画像は 135枚中 121枚に説明的な alt があり、9枚はファイル名がそのまま alt（`maedori-hiyou-souba.md` `maedori-junbi.md`。例 `![20260210%20rina%20syuuhei6604.jpg](…)`）
+- **alt**: ギャラリーは「Y & H 1」「Y & H 2」…と連番だけ（`components/ShowcaseStrip.tsx:128`、`app/gallery/[id]/page.tsx:64`）。帯は2周分描画するので、alt も「1〜2N」まで続く。ジャーナル本文の画像は 135枚中 121枚に説明的な alt があり、9枚はファイル名がそのまま alt（`maedori-hiyou-souba.md` `maedori-junbi.md`。例 `![<撮影日><カップル名><番号>.jpg](…)`）
 
 ### セキュリティ・その他（軽微）
 - `next.config.ts` のヘッダー: `X-Content-Type-Options` / `X-Frame-Options: SAMEORIGIN` / `Referrer-Policy` / `Permissions-Policy` は全パスに付く。**Content-Security-Policy はない**。外部から読むのは GA4（googletagmanager）と YouTube の iframe だけなので、CSP を入れるならこの2つを許可すればよい（入れるかは判断事項）
@@ -157,7 +157,7 @@
 7. **ギャラリーの画像の出し方**（1-6, 1-7）。サムネイルを別に作るか `next/image` にするか。gallery-case-add スキルの手順も変わる
 8. **OGP の共通関数化**（1-5）と **`<h1>` の付与**（1-8）。見た目は変えずにできるが全ページに触る
 9. 補足文字色 `#9a9088` のコントラスト（2.92:1）をどこまで上げるか
-10. 画像のファイル名にお客様の名前が入っているもの（例 `20251124-rie-tomo6014.jpg`、`20260210 rina syuuhei6604.jpg`）があり、一部は記事の alt にもそのまま出ている。掲載の同意の範囲内か確認を（今回は変更していない）
+10. 画像のファイル名にお客様の名前が入っているもの（例 `<撮影日>-<カップル名><番号>.jpg`）があり、一部は記事の alt にもそのまま出ている。掲載の同意の範囲内か確認を（今回は変更していない）→ **2026-11-29 に全189ファイルを `case-XX-<番号>` へ付け替えて解決**
 11. 外部リンク（`lin.ee/OYalLp6`、岡崎市の FAQ ページ、YouTube）は、この環境のネットワーク制限で到達確認ができなかった。手元で一度開いて確認を
 
 ---
