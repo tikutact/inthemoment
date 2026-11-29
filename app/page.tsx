@@ -254,9 +254,9 @@ export default async function Home() {
             {[
               "/instagram/DSCF2772.jpg",
               "/instagram/A7C04414.jpg",
-              "/instagram/20251124-rie-tomo6109.jpg",
-              "/instagram/20251124-rie-tomo6524.jpg",
-              "/instagram/20251124-rie-tomo6014.jpg",
+              "/instagram/case-02-6109.jpg",
+              "/instagram/case-02-6524.jpg",
+              "/instagram/case-02-6014.jpg",
               "/instagram/DSCF4461.jpg",
               "/instagram/DSCF4108.jpg",
               "/instagram/DSCF3036.jpg",

@@ -5,7 +5,7 @@ category: knowledge
 order: 10
 date: 2026-07-31
 dateModified: 2026-11-12
-cover: /gallery/case-02/20251124-rie-tomo6021.jpg
+cover: /gallery/case-02/case-02-6021.jpg
 ---
 
 前撮り・フォトウェディングのロケ地を、名古屋・愛知を中心にまとめました。in the momentが実際に撮影してきた場所だけを、その日の写真とともに。
@@ -59,7 +59,7 @@ cover: /gallery/case-02/20251124-rie-tomo6021.jpg
 白い壁とガラスの現代建築。画面から余計なものが消えて、静かで凛とした写真になります。庭で撮るための申請の流れは「[豊田市美術館の前撮り](https://www.inthemoment.jp/journal/38f00e997dfa81379752dd7b58e15ae5)」に。
 
 
-![豊田市美術館での前撮り](/gallery/case-06/20250310%20yu-ka%20souichi2743.jpg)
+![豊田市美術館での前撮り](/gallery/case-06/case-06-2743.jpg)
 
 
 **東岡崎の街（岡崎市）**
@@ -131,7 +131,7 @@ cover: /gallery/case-02/20251124-rie-tomo6021.jpg
 1913年（大正2年）に建てられた、ヴォーリズ設計の洋館。窓からのやわらかい光と白い室内が、ふたりの表情を明るく見せてくれます。借り方や部屋の様子は「[吉田邸の前撮り](https://www.inthemoment.jp/journal/yoshidatei-omihachiman)」に。
 
 
-![吉田邸の窓辺](/gallery/case-02/20251124-rie-tomo6049.jpg)
+![吉田邸の窓辺](/gallery/case-02/case-02-6049.jpg)
 
 
 **龍王ヶ渕（奈良・宇陀）**
@@ -140,7 +140,7 @@ cover: /gallery/case-02/20251124-rie-tomo6021.jpg
 水鏡で知られる、山あいの静かな池。晩秋はススキの野原が夕日に色づきます。駐車場や道のことは「[龍王ヶ渕の前撮り](https://www.inthemoment.jp/journal/37600e997dfa81db9e51c06cf2bfb352)」に。
 
 
-![龍王ヶ渕のススキ野原](/gallery/case-02/20251124-rie-tomo6524.jpg)
+![龍王ヶ渕のススキ野原](/gallery/case-02/case-02-6524.jpg)
 
 
 **GOSPEL（京都・左京区）**
@@ -149,7 +149,7 @@ cover: /gallery/case-02/20251124-rie-tomo6021.jpg
 アンティークの家具が並ぶ洋館。クラシックなキッチンで、暮らしの続きのような時間を残せます。
 
 
-![京都・GOSPELの洋館](/gallery/case-05/20260210%20rina%20syuuhei6797.jpg)
+![京都・GOSPELの洋館](/gallery/case-05/case-05-6797.jpg)
 
 
 **宝が池公園（京都・左京区）**

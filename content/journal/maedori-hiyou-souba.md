@@ -42,7 +42,7 @@ faq:
 平均の数字だけを見て比べるより、その中身を見るほうが、ふたりに合う金額が見えてきます。
 
 
-![窓辺の光のなかでブーケを持つ花嫁](/gallery/case-02/20251124-rie-tomo5895.jpg)
+![窓辺の光のなかでブーケを持つ花嫁](/gallery/case-02/case-02-5895.jpg)
 
 
 ## in the moment の料金
@@ -73,7 +73,7 @@ faq:
 各プランの内容と当日の流れは、[プラン一覧](https://www.inthemoment.jp/plan)にまとめています。
 
 
-![前髪を整える花嫁](/gallery/case-06/20250310%20yu-ka%20souichi2600.jpg)
+![前髪を整える花嫁](/gallery/case-06/case-06-2600.jpg)
 
 
 ## 含まれるもの、別にかかるもの
@@ -98,7 +98,7 @@ faq:
 ドレスでなく、ふだんの服で撮る前撮りもあります。私服で撮るときの考え方は「[私服の前撮り・フォトウェディング](https://www.inthemoment.jp/journal/maedori-shifuku)」にまとめています。
 
 
-![普段着で愛猫を抱くふたり](/gallery/case-06/20250310%20yu-ka%20souichi2578.jpg)
+![普段着で愛猫を抱くふたり](/gallery/case-06/case-06-2578.jpg)
 
 
 ## 総額の例

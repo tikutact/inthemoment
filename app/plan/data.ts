@@ -98,7 +98,7 @@ export const plans: Record<string, PlanData> = {
     image: "/plan2-1200.jpg",
     heroImage: "/plan/photo-movie-hero.jpg",
     tierImage: "/gallery/case-02/DSCF3957.jpg",
-    midImage: "/gallery/case-02/20251124-rie-tomo6014.jpg",
+    midImage: "/gallery/case-02/case-02-6014.jpg",
     youtubeUrl: "https://youtu.be/q1lzqqLZfPc",
     description:
       "写真と映像、両方でふたりの記憶を包む。\n式当日に流すオープニングムービーと、\n静止した一瞬としての写真を同日に撮影します。",
