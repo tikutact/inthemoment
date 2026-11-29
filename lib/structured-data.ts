@@ -3,6 +3,7 @@
 
 import type { PlanData } from "@/app/plan/data";
 import type { Article } from "@/lib/notion";
+import { priceRange } from "@/lib/pricing";
 
 export const SITE_URL = "https://www.inthemoment.jp";
 const SITE_NAME = "in the moment";
@@ -92,7 +93,7 @@ export function localBusinessLd(): Record<string, unknown> {
       { "@type": "State", name: "岐阜県" },
       { "@type": "State", name: "三重県" },
     ],
-    priceRange: "¥100,000〜¥205,000",
+    priceRange,
     sameAs: ["https://www.instagram.com/in_the_moment_film/"],
   };
 }

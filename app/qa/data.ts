@@ -1,3 +1,5 @@
+import { fees } from "@/lib/pricing";
+
 export type QaItem = { q: string; a: string };
 export type QaGroup = { category: string; items: QaItem[] };
 
@@ -32,7 +34,7 @@ export const qaData: QaGroup[] = [
       },
       {
         q: "愛知県外でも撮影できますか？",
-        a: "国内全域への出張撮影が可能です。交通費・宿泊費は別途ご負担いただきます。宿泊を伴う場合は+¥18,000となります。",
+        a: `国内全域への出張撮影が可能です。交通費・宿泊費は別途ご負担いただきます。宿泊を伴う場合は+${fees.overnight}となります。`,
       },
     ],
   },

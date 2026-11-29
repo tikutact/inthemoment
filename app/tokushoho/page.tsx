@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Navigation from "@/components/Navigation";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumb } from "@/lib/structured-data";
+import { fees } from "@/lib/pricing";
 
 export const metadata: Metadata = {
   title: "特定商取引法に基づく表記",
@@ -37,11 +38,11 @@ const rows: { label: string; value: React.ReactNode }[] = [
     label: "商品代金以外の必要料金",
     value: (
       <>
-        土日祝日の撮影：+¥10,000
+        {`土日祝日の撮影：+${fees.weekend}`}
         <br />
-        交通費：大須観音駅からの実費
+        {`交通費：${fees.travelOrigin}からの実費`}
         <br />
-        宿泊を伴う出張：出張費 +¥18,000（宿泊費は別途実費）
+        {`宿泊を伴う出張：出張費 +${fees.overnight}（宿泊費は別途実費）`}
         <br />
         衣装費・ヘアメイク会場費・撮影地の利用料など、実費が別途発生する場合があります。
       </>
